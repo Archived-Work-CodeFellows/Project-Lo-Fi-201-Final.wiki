@@ -1,4 +1,7 @@
 
-#ToDo
-* Complete Team Agreement
+
+# ToDo
+* 2/20, Complete Team Agreement
+
+
 
