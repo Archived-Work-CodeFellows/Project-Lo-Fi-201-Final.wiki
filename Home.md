@@ -1,1 +1,4 @@
-Welcome to the Project-Lo-Fi wiki!
+
+#ToDo
+* Complete Team Agreement
+
