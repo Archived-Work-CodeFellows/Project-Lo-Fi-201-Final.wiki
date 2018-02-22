@@ -1,6 +1,16 @@
 # ToDo
 * ~2/20, Complete Team Agreement~
 * Write to-do list
+* (JS) Fader (Harmony) - loop continuously.
+* (JS) Fader (Chaos) - Harmony is MVP, but could be made more random.
+* (JS) Volume Controller
+* (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
+* (CSS/JS) - Style Guide?
+* (HTML) - About Us
+* (HTML) - Profile 
+* (JS) - About Us (as needed?)
+* (JS) - Profile (local storage, fake login/preferences)
+
 
 # Requirements
 * Three pages.
