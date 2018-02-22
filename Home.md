@@ -17,11 +17,11 @@
 * Privacy Policy/Terms and Conditions
 
 # Index.html 
-** Two images with clickable events
-** When clickable image is clicked, video will expand to fill the space.
-** Player resides on same page somewhere.
-** Player will have start/stop and volume.
-** JavaScript behind index.html will control the looping and fading of tracks.
+* Two images with clickable events
+* When clickable image is clicked, video will expand to fill the space.
+* Player resides on same page somewhere.
+* Player will have start/stop and volume.
+* JavaScript behind index.html will control the looping and fading of tracks.
 
 # Profile 
 * Name, email, bio, preferences(?), mock-vote counter, photo (gravatar), mock billing.
