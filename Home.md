@@ -7,10 +7,9 @@
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (CSS/JS) - Style Guide?
 * (HTML) - About Us
-* (HTML) - Profile 
 * (JS) - About Us (as needed?)
+* (HTML) - Profile 
 * (JS) - Profile (local storage, fake login/preferences)
-
 
 # Requirements
 * Three pages.
