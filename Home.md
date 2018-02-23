@@ -7,7 +7,7 @@
 * (JS) Index turn on/off audio with click event
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (CSS/JS) - Style Guide?
-* (HTML) - About Us
+* (HTML) - About Us - Eric
 * (JS) - About Us (as needed?)
 * (HTML) - Profile - Bryan
 * (JS) - Profile (local storage, fake login/preferences) - Bryan
