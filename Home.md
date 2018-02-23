@@ -6,11 +6,11 @@
 * (JS) Volume Controller
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (CSS/JS) - Style Guide?
-* (HTML) - About Us - Bryan
+* (HTML) - About Us
 * (JS) - About Us (as needed?)
 * (HTML) - Profile - Bryan
-* (JS) - Profile (local storage, fake login/preferences)
-* (Assets) - Fix file naming - Eric
+* (JS) - Profile (local storage, fake login/preferences) - Bryan
+* ~(Assets) - Fix file naming - Eric~
 
 # Requirements
 * Three pages.
