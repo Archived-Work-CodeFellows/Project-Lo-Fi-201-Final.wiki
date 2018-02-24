@@ -2,10 +2,10 @@
 * ~2/20, Complete Team Agreement~
 * ~Write to-do list~
 * ~(JS) Fader (Harmony) - loop continuously. - Eric~
-* (JS) Fader (Chaos) - Harmony is MVP, but could be made more random.
+* (JS stretch) Fader (Chaos) - Harmony is MVP, but could be made more random.
 * (JS) Volume Controller
 * (JS) Index turn on/off audio with click event
-* (JS Stretch) Set up random source selector for audio tracks
+* (JS) Create constructor for Audio, set up random source selector for audio tracks - Eric
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (CSS/JS) - Style Guide?
 * ~(HTML) - About Us - Eric~
