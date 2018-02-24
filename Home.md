@@ -8,7 +8,7 @@
 * (JS Stretch) Set up random source selector for audio tracks
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (CSS/JS) - Style Guide?
-* (HTML) - About Us - Eric
+* ~(HTML) - About Us - Eric~
 * (JS) - About Us (as needed?)
 * (HTML) - Profile - Bryan
 * (JS) - Profile (local storage, fake login/preferences) - Bryan
