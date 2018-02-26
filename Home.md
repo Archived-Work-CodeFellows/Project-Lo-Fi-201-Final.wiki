@@ -9,12 +9,19 @@
 * ~(JS) - Create constructor for Audio, set up random source selector for audio tracks - Eric~
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (HTML/CSS) - Index video styling - David
-* (CSS/JS) - Style Guide - Eric, Bryan, David
+* ~(CSS/JS) - Style Guide - Eric, Bryan, David~
 * ~(HTML) - About Us - Eric~
 * (JS) - About Us (as needed?)
 * (HTML) - Profile - Bryan
 * (JS) - Profile (local storage, fake login/preferences) - Bryan
 * ~(Assets) - Fix file naming - Eric~
+
+# Stretch Goals
+* Extracting metadata from mp3 files with LameJS, use it for both under the hood and UI interactions
+* More Genres of stream-able music
+* Search for royalty music to insert into to mixes
+* User Mixer to mix multiple sounds for their own designed experience
+
 
 # Requirements
 * Three pages.
