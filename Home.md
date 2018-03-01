@@ -3,15 +3,13 @@
 * ~Write to-do list~
 * ~(JS) Fader (Harmony) - loop continuously. - Eric~
 * (JS stretch) Fader (Chaos) - Harmony is MVP, but could be made more random.
-* (JS) - ~Volume Controller,~ Maybe track duration and timing (UI) - Eric
-* (JS) - Index turn on/off audio with click event
-* (JS/localStorage) - Store user session, to remember selection
+* ~(JS) - Volume Controller - Eric~
+* ~(JS) - Index turn on/off audio with click event - Eric~
 * ~(JS) - Create constructor for Audio, set up random source selector for audio tracks - Eric~
 * (HTML) - Partially complete. May need headers (menu), footers (T/C, etc), and Styling.
 * (HTML/CSS) - Index video styling - David
 * ~(CSS/JS) - Style Guide - Eric, Bryan, David~
 * ~(HTML) - About Us - Eric~
-* (JS) - About Us (as needed?)
 * (HTML) - Profile - Bryan
 * (JS) - Profile (local storage, fake login/preferences) - Bryan
 * ~(Assets) - Fix file naming - Eric~
