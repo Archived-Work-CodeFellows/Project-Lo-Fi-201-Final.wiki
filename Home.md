@@ -27,7 +27,6 @@
 * Three pages.
 * Accept and process user input
 * All members must contribute to HTML/CSS/JS.
-* Use OpenGraph Protocol
 * Stretch: Style Guide
 
 
